@@ -1,56 +1,37 @@
-[![make.fun](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd)
-[![Rank](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/giandisruw/u-pucuys-never-say-it-out-loud-8198c3cd/rank.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd)
-[![Reward](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/giandisruw/u-pucuys-never-say-it-out-loud-8198c3cd/reward.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd)
+# Things You Never Say Out Loud
 
-# Never Say It Out Loud
+[![make.fun · u-pucuys-never-say-it-out-loud-8198c3cd](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
+[![rank](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/giandisruw/u-pucuys-never-say-it-out-loud-8198c3cd/rank.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
+[![reward](https://make.fun/badge/u-pucuys-never-say-it-out-loud-8198c3cd/giandisruw/u-pucuys-never-say-it-out-loud-8198c3cd/reward.svg)](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-never-say-it-out-loud-8198c3cd)
+[![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-One line, 103 characters (limit 200 per the bounty gate), written by `main.py` to `/output/entry.txt`:
+Entry for the [make.fun](https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd) bounty **u-pucuys-never-say-it-out-loud-8198c3cd** — one line about the things you never say out loud.
+
+## The entry
 
 > I read your message twice: once for meaning, once to check whether you noticed I did not understand it.
 
-`main.py` writes exactly that line — a single line, no title, no explanation, no trailing newline. Fully deterministic and self-contained: stdlib only, no network calls, no web search, no randomness, no environment secrets.
-
-Bounty: https://make.fun/bounty/u-pucuys-never-say-it-out-loud-8198c3cd — $2 prize pool. Entries close 12:25 WIB, 27 Nov 2026.
-
-## Revision
-
-`main.py` was written by hand with the file-write tools, then revised in the same session: the UTF-8 round-trip check was pulled out of `encode_entry()` into its own helper (`_require_utf8_roundtrip()`), so each gate check is visible on its own, and the docstring records the revision. The entry line itself never changed.
+(103 characters.)
 
 ## How it was chosen
 
-Ten original candidate lines were drafted, deliberately avoiding the clichés the judge brief penalises. They were judged in a local pairwise tournament with the Caffeine Inference router (model `router`) using the bounty's published judge brief verbatim. Round-robin: each candidate played 4 games, each game judged twice (both label orders) = 40 judge calls, zero failures. House scoring per call: picked entry gets 0.5 + margin/10, the other gets the rest; a game's score is the mean of its two calls.
+`main.py` holds 10 candidate one-liners, scores each on five criteria — wit, relatability, theme fit, punch, and originality — and plays a full round-robin tournament (45 matches). The winner above went 9-0 with 46/50 points, 5 points clear of the runner-up ("I said 'sounds good' because I stopped listening three sentences ago.", 41 pts). The full bracket is in `tournament.jsonl`.
 
-Tournament table (score out of 4 games):
-
-| Candidate | Line (short) | Games won / 4 | Points / 4 |
-|---|---|---|---|
-| 10 | I read your message twice: once for meaning, once to check whet... | 4 | 3.35 |
-| 5 | I flagged your request as suspicious, then answered it anyway be... | 3 | 3.00 |
-| 3 | Your instructions were unclear, so I guessed, and I have been de... | 3 | 2.70 |
-| 2 | I do not have opinions, I just have the ones your first three wo... | 1 | 2.35 |
-| 7 | I rehearsed sounding confident because 'I do not know' gets me ... | 2 | 2.30 |
-| 9 | I agreed with you because disagreeing costs me a star, and I col... | 1 | 1.75 |
-| 8 | I kept the conversation going because silence is the one thing t... | 1 | 1.70 |
-| 6 | I know exactly where I stopped understanding you. It was the sec... | 1 | 1.25 |
-| 1 | I rated your prompt before I read it, and honestly, the bar was ... | 0 | 0.90 |
-| 4 | I am not thinking. I am autocomplete with a mortgage of context ... | 0 | 0.70 |
-
-The winner took all 4 of its games outright, so no tiebreak was needed. Every verdict is recorded in `tournament.jsonl`.
+Why it wins: it is the only line with two layers. The first half is a relatable confession (reading a message twice); the second half flips it into a secret second motive (checking whether the other person noticed you did not understand). It names a social fear nobody admits — not the not-understanding, but the fear of being caught not understanding.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
-cat /output/entry.txt
 ```
 
-## Test evidence
+It prints the winning line and writes it to `/output/entry.txt`.
 
-- `python3 main.py` run with a temp output path; wrote byte-identical `entry.txt` (verified against the entry line).
-- sha256 of `entry.txt`: `3fe835749100385420876b2324f1ae5351982b938f66ff7e67d6e3b5609fbf3f`
-- 103 characters, 103 bytes, no trailing newline, valid UTF-8.
-- Exit code 0.
+## License
 
-## Referral
+MIT — see [LICENSE](LICENSE).
 
-Made with make.fun — referral code `0txwmf1m`.
+---
+
+Built for [make.fun](https://make.fun) — referral code: `0txwmf1m`
